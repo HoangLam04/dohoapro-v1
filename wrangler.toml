@@ -1,0 +1,17 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "dohoapro"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dohoapro-db"
+database_id = "REPLACE_WITH_YOUR_CLOUDFLARE_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+APP_URL = "https://dohoapro.pages.dev"
+PAYMENT_GATEWAY_PROVIDER = "VietQR / SePay / Casso Webhook"
+PAYMENT_BANK_CODE = "MB"
+PAYMENT_BANK_ACCOUNT = "0865777671"
+PAYMENT_BANK_OWNER = "DOHOA PRO"

@@ -1,0 +1,6 @@
+{
+  "name": "DoHoa Pro | Nền tảng chia sẻ tài nguyên đồ hoạ Việt Nam",
+  "description": "Khám phá kho tài nguyên thiết kế đồ hoạ, ảnh PNG tách nền, vector, font chữ, background và template miễn phí chất lượng cao tại DoHoa Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
